@@ -21,63 +21,63 @@
         <rect x="25" y="60" width="350" height="12" rx="6" fill="#2d2b55" />
 
         <g class="bar-container">
-          <rect x="25" y="60" width="123.46741164579906" height="12" fill="#b07219" /><rect x="148.46741164579907" y="60" width="78.06204734086518" height="12" fill="#563d7c" /><rect x="226.52945898666425" y="60" width="77.97533023879402" height="12" fill="#e34c26" /><rect x="304.50478922545824" y="60" width="38.52991106389186" height="12" fill="#555555" /><rect x="343.0347002893501" y="60" width="11.378225188253442" height="12" fill="#f1e05a" /><rect x="354.41292547760355" y="60" width="6.480971893624262" height="12" fill="#8b5cf6" /><rect x="360.8938973712278" y="60" width="5.740708364670113" height="12" fill="#f34b7d" /><rect x="366.63460573589794" y="60" width="5.431676854783897" height="12" fill="#4F5D95" />
+          <rect x="25" y="60" width="132.10576120815367" height="12" fill="#b07219" /><rect x="157.10576120815367" y="60" width="75.08531336460786" height="12" fill="#563d7c" /><rect x="232.19107457276152" y="60" width="75.00190303904141" height="12" fill="#e34c26" /><rect x="307.1929776118029" y="60" width="37.060652963790524" height="12" fill="#555555" /><rect x="344.25363057559343" y="60" width="10.944340212632895" height="12" fill="#f1e05a" /><rect x="355.1979707882263" y="60" width="6.233833496770804" height="12" fill="#8b5cf6" /><rect x="361.4318042849971" y="60" width="5.521798379357027" height="12" fill="#f34b7d" /><rect x="366.95360266435415" y="60" width="5.224551143987665" height="12" fill="#4F5D95" />
         </g>
         
         
         <g>
           <circle cx="30" cy="90" r="5" fill="#b07219" />
           <text x="40" y="95" class="text">
-            Java <tspan class="percent" dx="5">35.28%</tspan>
+            Java <tspan class="percent" dx="5">37.74%</tspan>
           </text>
         </g>
       
         <g>
           <circle cx="225" cy="90" r="5" fill="#563d7c" />
           <text x="235" y="95" class="text">
-            CSS <tspan class="percent" dx="5">22.30%</tspan>
+            CSS <tspan class="percent" dx="5">21.45%</tspan>
           </text>
         </g>
       
         <g>
           <circle cx="30" cy="115" r="5" fill="#e34c26" />
           <text x="40" y="120" class="text">
-            HTML <tspan class="percent" dx="5">22.28%</tspan>
+            HTML <tspan class="percent" dx="5">21.43%</tspan>
           </text>
         </g>
       
         <g>
           <circle cx="225" cy="115" r="5" fill="#555555" />
           <text x="235" y="120" class="text">
-            C <tspan class="percent" dx="5">11.01%</tspan>
+            C <tspan class="percent" dx="5">10.59%</tspan>
           </text>
         </g>
       
         <g>
           <circle cx="30" cy="140" r="5" fill="#f1e05a" />
           <text x="40" y="145" class="text">
-            JavaScript <tspan class="percent" dx="5">3.25%</tspan>
+            JavaScript <tspan class="percent" dx="5">3.13%</tspan>
           </text>
         </g>
       
         <g>
           <circle cx="225" cy="140" r="5" fill="#8b5cf6" />
           <text x="235" y="145" class="text">
-            PLSQL <tspan class="percent" dx="5">1.85%</tspan>
+            PLSQL <tspan class="percent" dx="5">1.78%</tspan>
           </text>
         </g>
       
         <g>
           <circle cx="30" cy="165" r="5" fill="#f34b7d" />
           <text x="40" y="170" class="text">
-            C++ <tspan class="percent" dx="5">1.64%</tspan>
+            C++ <tspan class="percent" dx="5">1.58%</tspan>
           </text>
         </g>
       
         <g>
           <circle cx="225" cy="165" r="5" fill="#4F5D95" />
           <text x="235" y="170" class="text">
-            PHP <tspan class="percent" dx="5">1.55%</tspan>
+            PHP <tspan class="percent" dx="5">1.49%</tspan>
           </text>
         </g>
       
